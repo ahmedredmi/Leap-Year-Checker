@@ -1,0 +1,123 @@
+:root {
+  --bg-color: #f0f0f0;
+  --text-color: #111;
+  --card-bg: #fff;
+}
+
+body.dark {
+  --bg-color: #1e1e1e;
+  --text-color: #f5f5f5;
+  --card-bg: #2a2a2a;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+/* Container */
+.container {
+  background-color: var(--card-bg);
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Input */
+input {
+  padding: 0.8rem;
+  width: 100%;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Button */
+button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #007BFF;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Result Box */
+.result {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Toggle Button */
+.toggle-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.6rem 0.8rem;
+  background-color: #444;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  color: white;
+  font-size: 1.2rem;
+  transition: background-color 0.3s ease;
+}
+
+.toggle-btn:hover {
+  background-color: #000;
+}
+
+.toggle-btn i {
+  transition: transform 0.3s ease;
+}
+
+.toggle-btn:hover i {
+  transform: rotate(20deg);
+}
+
+/* Mobile Responsive */
+@media (max-width: 500px) {
+  .container {
+    max-width: 300px;
+    min-height: 480px;
+    padding: 2rem 1.2rem;
+  }
+
+  input, button {
+    font-size: 1rem;
+    padding: 0.8rem;
+  }
+
+  .result {
+    font-size: 1rem;
+  }
+
+  .toggle-btn {
+    font-size: 1rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  input {
+    max-width: 90%;
+  }
+}
